@@ -66,6 +66,18 @@
       ]
     },
     {
+      "description": "Group emnapi runtime and core updates together",
+      "groupName": "emnapi",
+      "matchManagers": ["npm"],
+      "matchPackageNames": ["/^@emnapi\\//"]
+    },
+    {
+      "description": "Keep ICU4X Rust crates on the same release",
+      "groupName": "ICU4X",
+      "matchManagers": ["cargo"],
+      "matchPackageNames": ["icu", "/^icu_/"]
+    },
+    {
       "description": "Automerge non-major updates",
       "matchUpdateTypes": ["minor", "patch"],
       "automerge": true
