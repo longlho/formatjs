@@ -344,9 +344,9 @@ http_archive = use_repo_rule("@bazel_tools//tools/build_defs/repo:http.bzl", "ht
 http_archive(
     name = "emnapi_wasi",
     build_file_content = 'exports_files(["lib/wasm32-wasip1/libemnapi-basic-napi-rs.a"], visibility = ["//visibility:public"])',
-    sha256 = "e93c0e2d5ef7da345d6c5370de0dc19dd02c3eda493c61881b376b73fc534db1",
+    sha256 = "5824184a60a9d608fb9404e55f5c17cabb85bd53ec9065dd3f1f6fb688456f47",
     strip_prefix = "package",
-    urls = ["https://registry.npmjs.org/emnapi/-/emnapi-2.0.0-beta.3.tgz"],
+    urls = ["https://registry.npmjs.org/emnapi/-/emnapi-2.0.0-beta.4.tgz"],
 )
 
 http_archive(
